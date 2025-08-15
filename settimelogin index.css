@@ -1,0 +1,85 @@
+.img {
+    width: 900px;
+    height: 590px;
+    margin: 30px;
+    margin-left: 200px;
+    margin-top: 20px;
+}
+.stt {
+    list-style: none;
+    margin-top: -600px;
+    font-weight: bold;
+    color: white;
+    font-size: 40px;
+    margin-left: 490px;
+}
+.user {
+    width: 80px;
+    margin-top: 20px;
+    margin-left: 630px;
+}
+.form {
+    margin-left: 460px;
+}
+input {
+    padding: 10px;
+    width: 400px;
+    border: none;
+    outline: none;
+    border-radius: 50px;
+}
+.checkbox {
+    margin-left: -180px;
+}
+label {
+    margin-left: -180px;
+    color: white;
+}
+button {
+    padding: 10px;
+    padding-left: 150px;
+    padding-right: 150px;
+    margin-left: 35px;
+    border-radius: 50px;
+    cursor: pointer;
+    font-weight: bolder;
+    border: none;
+    color: darkblue;
+    background-color: yellow;
+}
+.olw {
+    list-style: none;
+    color: darkblue;
+    margin-left: 615px;
+    margin-top: 20px;
+}
+.fb {
+    width: 30px;
+    margin-left: 570px;
+    margin-top: 20px;
+    cursor: pointer;
+}
+.fb:hover {
+    transform: scale(1.4);
+    transition: 1s ease;
+}
+.x {
+    width: 50px;
+    margin-left: 30px;
+    margin-bottom: -4px;
+    cursor: pointer;
+}
+.x:hover {
+    transform: scale(1.4);
+    transition: 1s ease;
+}
+.inst {
+    width: 27px;
+    margin-left: 30px;
+    margin-bottom: 1px;
+    cursor: pointer;
+}
+.inst:hover {
+    transform: scale(1.4);
+    transition: 1s ease;
+}
